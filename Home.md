@@ -70,6 +70,12 @@ Steps to be followed for creating Product Architecture
 
 
 
+![capture](https://user-images.githubusercontent.com/42692629/47510950-cd8c0600-d896-11e8-92c8-d3778f53d208.PNG)
+
+
+
+
+
 
 
 
