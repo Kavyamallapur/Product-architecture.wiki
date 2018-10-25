@@ -14,3 +14,12 @@ Steps to be followed for creating Product Architecture
 
 Step 1. Creation of  functional structure
 
+
+![step 1](https://user-images.githubusercontent.com/42692629/47504011-07eea680-d889-11e8-9e6b-37a652cc45f7.PNG)
+
+
+Step 2. Clustering of  associated Functions
+ and sub functions into module chunks
+
+
+
